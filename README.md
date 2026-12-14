@@ -10,20 +10,18 @@
 
 ### Hey, I'm Abhijeeth. <sup>✳</sup>
 
-I like the space where **a useful idea becomes a product people actually want to use.**
+I'm a final-year computer science student in Hyderabad, graduating in 2027. I'm looking for a **full-stack or frontend internship**.
 
-I design interfaces, build the systems behind them, and keep refining the little things that make software feel effortless.
-
-Not just screens. **The whole experience.**
+I work with **React, TypeScript, Node.js, Express and MongoDB**. My current project is MenuDot, where I'm building the software behind a restaurant order, from the table to the kitchen.
 
 </td>
 <td valign="top">
 
 ```js
-const approach = {
-  curiosity: "always",
-  detail: "intentional",
-  mindset: "ship & improve",
+const projects = {
+  MenuDot: "QR ordering",
+  JSPulse: "VS Code extension",
+  Maploc: "Live maps",
 };
 ```
 
@@ -40,7 +38,7 @@ const approach = {
 
 ### THE WORK <sup>↘</sup>
 
-*Not a list of everything I've tried. A few things worth opening.*
+*A few projects you can explore, with links to the code.*
 
 <table>
 <tr>
@@ -48,13 +46,13 @@ const approach = {
 
 <sub>01 / BUILDING FOR THE REAL WORLD</sub>
 
-## [MenuDot ↗](https://menudot.vercel.app)
+## [MenuDot ↗](https://github.com/abhijeeth-dev-25/menudot-backend)
 
 **A better flow for the dining table.**
 
-Exploring how ordering, QR dining and restaurant operations can work as one connected experience.
+The order service sends live status updates to the right table and triggers inventory deductions when an order moves to completed.
 
-<a href="https://menudot.vercel.app">Explore the product ↗</a>
+<a href="https://github.com/abhijeeth-dev-25/menudot-backend/blob/main/src/services/restaurant/order.service.js">Read the order service ↗</a>
 
 </td>
 <td width="50%" valign="top">
@@ -139,7 +137,7 @@ AN IDEA
 
 If you're working on something interesting, I'd love to hear about it.
 
-**[Say hello ↗](mailto:abhijeethkar.geddam.dev@gmail.com)** &nbsp; / &nbsp; **[Browse all experiments ↗](https://github.com/abhijeeth-dev-25?tab=repositories)**
+**[Say hello ↗](mailto:abhijeethkar.geddam.dev@gmail.com)** &nbsp; / &nbsp; **[LinkedIn ↗](https://www.linkedin.com/in/abhijeethkar-geddam/)** &nbsp; / &nbsp; **[Browse all experiments ↗](https://github.com/abhijeeth-dev-25?tab=repositories)**
 
 <br/>
 
