@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="252" viewBox="0 0 1100 252" role="img" aria-labelledby="title desc">
+<title id="title">JS Pulse · Linked list example</title>
+<desc id="desc">Starting with node A, each append adds one new node at the tail. The highlighted line and the last node change together.</desc>
+<defs><pattern id="dots" width="21" height="21" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#d9dce4" opacity=".21"/></pattern>
+<linearGradient id="panel" x1="0" x2="1" y1="0" y2=".35"><stop stop-color="#191c22"/><stop offset="1" stop-color="#0f1116"/></linearGradient>
+<linearGradient id="focus"><stop stop-color="#ff7842" stop-opacity=".19"/><stop offset="1" stop-color="#ff7842" stop-opacity=".018"/></linearGradient>
+<linearGradient id="node" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#2d3039"/><stop offset="1" stop-color="#1d2027"/></linearGradient>
+<linearGradient id="hot" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#ffad75"/><stop offset="1" stop-color="#ff7136"/></linearGradient>
+<clipPath id="panelClip"><rect width="1100" height="252" rx="17"/></clipPath>
+<style>
+.focus0{opacity:0}.show0{opacity:1}
+.focus1{opacity:0}.show1{opacity:1}
+.focus2{opacity:0}.show2{opacity:1}
+.focus3{opacity:1}.show3{opacity:1}
+.compact{display:none}
+@media (max-width:580px){.wide{display:none}.compact{display:inline}}
+@media (prefers-reduced-motion:no-preference){
+  .focus0{animation:step0 10s linear infinite}
+  .focus1{animation:step1 10s linear infinite}
+  .show1{animation:add1 10s linear infinite}
+  .focus2{animation:step2 10s linear infinite}
+  .show2{animation:add2 10s linear infinite}
+  .focus3{animation:step3 10s linear infinite}
+  .show3{animation:add3 10s linear infinite}
+}
+@keyframes step0{0%,20%{opacity:1}22%,99%{opacity:0}100%{opacity:1}}
+@keyframes step1{0%,20%,46%,100%{opacity:0}22%,44%{opacity:1}}
+@keyframes step2{0%,44%,70%,100%{opacity:0}46%,68%{opacity:1}}
+@keyframes step3{0%,68%,100%{opacity:0}70%,98%{opacity:1}}
+@keyframes add1{0%,20%,100%{opacity:0}22%,98%{opacity:1}}
+@keyframes add2{0%,44%,100%{opacity:0}46%,98%{opacity:1}}
+@keyframes add3{0%,68%,100%{opacity:0}70%,98%{opacity:1}}
+</style>
+</defs>
+<g font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" fill="#ecedf1" clip-path="url(#panelClip)">
+<rect width="1100" height="252" fill="#101218"/>
+<g class="wide">
+<rect x="0" y="0" width="544" height="252" fill="url(#panel)"/>
+<path d="M544 0V252" fill="none" stroke="#393c44" stroke-width="1.6"/>
+<rect x="545" y="0" width="555" height="252" fill="url(#dots)" opacity=".61"/>
+<g fill="none" stroke="#ff8756" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2"><path d="M40 30l-8 8 8 8M53 30l8 8-8 8M49.5 27l-6 22"/><path d="M580 38h7l4-10 6 20 5-10h7"/></g>
+<g fill="#c4c8d1" font-size="19"><text x="78" y="45">linked-list-append.js</text><text x="626" y="45">linkedList</text></g>
+<path d="M31 68H512M580 68H1064" stroke="#34373f" stroke-width="1.5"/>
+<g class="focus0"><rect x="15" y="78" width="513" height="37" rx="4" fill="url(#focus)"/><rect x="15" y="78" width="3.5" height="37" rx="1.75" fill="#ff814c"/></g>
+<text x="34" y="104" fill="#9aa4b5" font-size="18">14</text><text x="78" y="104" font-size="21.5"><tspan fill="#c3acf9">let</tspan> linkedList = <tspan fill="#90c9ff">createNode</tspan>(<tspan fill="#ffab7a">"A"</tspan>);</text>
+<rect x="970" y="35" height="5" rx="2.5" width="18" fill="#424550"/><rect class="show0" x="970" y="35" height="5" rx="2.5" width="18" fill="#ff8756"/>
+<g class="focus1"><rect x="15" y="116" width="513" height="37" rx="4" fill="url(#focus)"/><rect x="15" y="116" width="3.5" height="37" rx="1.75" fill="#ff814c"/></g>
+<text x="34" y="142" fill="#9aa4b5" font-size="18">17</text><text x="78" y="142" font-size="21.5"><tspan fill="#90c9ff">append</tspan>(linkedList, <tspan fill="#ffab7a">"B"</tspan>);</text>
+<rect x="995" y="35" height="5" rx="2.5" width="18" fill="#424550"/><rect class="show1" x="995" y="35" height="5" rx="2.5" width="18" fill="#ff8756"/>
+<g class="focus2"><rect x="15" y="154" width="513" height="37" rx="4" fill="url(#focus)"/><rect x="15" y="154" width="3.5" height="37" rx="1.75" fill="#ff814c"/></g>
+<text x="34" y="180" fill="#9aa4b5" font-size="18">18</text><text x="78" y="180" font-size="21.5"><tspan fill="#90c9ff">append</tspan>(linkedList, <tspan fill="#ffab7a">"C"</tspan>);</text>
+<rect x="1020" y="35" height="5" rx="2.5" width="18" fill="#424550"/><rect class="show2" x="1020" y="35" height="5" rx="2.5" width="18" fill="#ff8756"/>
+<g class="focus3"><rect x="15" y="192" width="513" height="37" rx="4" fill="url(#focus)"/><rect x="15" y="192" width="3.5" height="37" rx="1.75" fill="#ff814c"/></g>
+<text x="34" y="218" fill="#9aa4b5" font-size="18">19</text><text x="78" y="218" font-size="21.5"><tspan fill="#90c9ff">append</tspan>(linkedList, <tspan fill="#ffab7a">"D"</tspan>);</text>
+<rect x="1045" y="35" height="5" rx="2.5" width="18" fill="#424550"/><rect class="show3" x="1045" y="35" height="5" rx="2.5" width="18" fill="#ff8756"/>
+<g transform="translate(624 158)"><g transform="translate(0 0)"><rect x="-36" y="-36" width="72" height="72" rx="11.5" fill="none" stroke="#505460" stroke-width="2" stroke-dasharray="3 6"/>
+<g class="show0">
+<rect x="-36" y="-36" width="72" height="72" rx="11.5" fill="url(#node)" stroke="#838c9d" stroke-width="2"/>
+<text x="0" y="11.5" text-anchor="middle" font-size="34.2" fill="#f2f1ef">A</text></g>
+<g class="focus0">
+<rect x="-41" y="-41" width="82" height="82" rx="16.5" fill="none" stroke="#ff834d" stroke-opacity=".33" stroke-width="2"/>
+<rect x="-36" y="-36" width="72" height="72" rx="11.5" fill="url(#hot)"/>
+<text x="0" y="11.5" text-anchor="middle" font-size="34.2" fill="#211b19">A</text></g>
+</g>
+<g transform="translate(132 0)"><g class="show1"><path d="M-92 0H-45m-9-7 9 7-9 7" fill="none" stroke="#a8b0bf" stroke-linejoin="round" stroke-linecap="round" stroke-width="3"/><text fill="#afb7c6" x="-66.0" y="-14" font-size="16" text-anchor="middle">next</text></g><rect x="-36" y="-36" width="72" height="72" rx="11.5" fill="none" stroke="#505460" stroke-width="2" stroke-dasharray="3 6"/>
+<g class="show1">
+<rect x="-36" y="-36" width="72" height="72" rx="11.5" fill="url(#node)" stroke="#838c9d" stroke-width="2"/>
+<text x="0" y="11.5" text-anchor="middle" font-size="34.2" fill="#f2f1ef">B</text></g>
+<g class="focus1">
+<rect x="-41" y="-41" width="82" height="82" rx="16.5" fill="none" stroke="#ff834d" stroke-opacity=".33" stroke-width="2"/>
+<rect x="-36" y="-36" width="72" height="72" rx="11.5" fill="url(#hot)"/>
+<text x="0" y="11.5" text-anchor="middle" font-size="34.2" fill="#211b19">B</text></g>
+</g>
+<g transform="translate(264 0)"><g class="show2"><path d="M-92 0H-45m-9-7 9 7-9 7" fill="none" stroke="#a8b0bf" stroke-linejoin="round" stroke-linecap="round" stroke-width="3"/><text fill="#afb7c6" x="-66.0" y="-14" font-size="16" text-anchor="middle">next</text></g><rect x="-36" y="-36" width="72" height="72" rx="11.5" fill="none" stroke="#505460" stroke-width="2" stroke-dasharray="3 6"/>
+<g class="show2">
+<rect x="-36" y="-36" width="72" height="72" rx="11.5" fill="url(#node)" stroke="#838c9d" stroke-width="2"/>
+<text x="0" y="11.5" text-anchor="middle" font-size="34.2" fill="#f2f1ef">C</text></g>
+<g class="focus2">
+<rect x="-41" y="-41" width="82" height="82" rx="16.5" fill="none" stroke="#ff834d" stroke-opacity=".33" stroke-width="2"/>
+<rect x="-36" y="-36" width="72" height="72" rx="11.5" fill="url(#hot)"/>
+<text x="0" y="11.5" text-anchor="middle" font-size="34.2" fill="#211b19">C</text></g>
+</g>
+<g transform="translate(396 0)"><g class="show3"><path d="M-92 0H-45m-9-7 9 7-9 7" fill="none" stroke="#a8b0bf" stroke-linejoin="round" stroke-linecap="round" stroke-width="3"/><text fill="#afb7c6" x="-66.0" y="-14" font-size="16" text-anchor="middle">next</text></g><rect x="-36" y="-36" width="72" height="72" rx="11.5" fill="none" stroke="#505460" stroke-width="2" stroke-dasharray="3 6"/>
+<g class="show3">
+<rect x="-36" y="-36" width="72" height="72" rx="11.5" fill="url(#node)" stroke="#838c9d" stroke-width="2"/>
+<text x="0" y="11.5" text-anchor="middle" font-size="34.2" fill="#f2f1ef">D</text></g>
+<g class="focus3">
+<rect x="-41" y="-41" width="82" height="82" rx="16.5" fill="none" stroke="#ff834d" stroke-opacity=".33" stroke-width="2"/>
+<rect x="-36" y="-36" width="72" height="72" rx="11.5" fill="url(#hot)"/>
+<text x="0" y="11.5" text-anchor="middle" font-size="34.2" fill="#211b19">D</text></g>
+</g>
+</g></g>
+<g class="compact">
+<text class="focus0" x="550" y="68" text-anchor="middle" font-size="46"><tspan fill="#c3acf9">let</tspan> linkedList = <tspan fill="#90c9ff">createNode</tspan>(<tspan fill="#ffab7a">"A"</tspan>);</text>
+<text class="focus1" x="550" y="68" text-anchor="middle" font-size="46"><tspan fill="#90c9ff">append</tspan>(linkedList, <tspan fill="#ffab7a">"B"</tspan>);</text>
+<text class="focus2" x="550" y="68" text-anchor="middle" font-size="46"><tspan fill="#90c9ff">append</tspan>(linkedList, <tspan fill="#ffab7a">"C"</tspan>);</text>
+<text class="focus3" x="550" y="68" text-anchor="middle" font-size="46"><tspan fill="#90c9ff">append</tspan>(linkedList, <tspan fill="#ffab7a">"D"</tspan>);</text>
+<g transform="translate(220 163)"><g transform="translate(0 0)"><rect x="-51" y="-51" width="102" height="102" rx="16.3" fill="none" stroke="#505460" stroke-width="2" stroke-dasharray="3 6"/>
+<g class="show0">
+<rect x="-51" y="-51" width="102" height="102" rx="16.3" fill="url(#node)" stroke="#838c9d" stroke-width="2"/>
+<text x="0" y="16.3" text-anchor="middle" font-size="48.4" fill="#f2f1ef">A</text></g>
+<g class="focus0">
+<rect x="-56" y="-56" width="112" height="112" rx="21.3" fill="none" stroke="#ff834d" stroke-opacity=".33" stroke-width="2"/>
+<rect x="-51" y="-51" width="102" height="102" rx="16.3" fill="url(#hot)"/>
+<text x="0" y="16.3" text-anchor="middle" font-size="48.4" fill="#211b19">A</text></g>
+</g>
+<g transform="translate(220 0)"><g class="show1"><path d="M-165 0H-60m-9-7 9 7-9 7" fill="none" stroke="#a8b0bf" stroke-linejoin="round" stroke-linecap="round" stroke-width="4"/></g><rect x="-51" y="-51" width="102" height="102" rx="16.3" fill="none" stroke="#505460" stroke-width="2" stroke-dasharray="3 6"/>
+<g class="show1">
+<rect x="-51" y="-51" width="102" height="102" rx="16.3" fill="url(#node)" stroke="#838c9d" stroke-width="2"/>
+<text x="0" y="16.3" text-anchor="middle" font-size="48.4" fill="#f2f1ef">B</text></g>
+<g class="focus1">
+<rect x="-56" y="-56" width="112" height="112" rx="21.3" fill="none" stroke="#ff834d" stroke-opacity=".33" stroke-width="2"/>
+<rect x="-51" y="-51" width="102" height="102" rx="16.3" fill="url(#hot)"/>
+<text x="0" y="16.3" text-anchor="middle" font-size="48.4" fill="#211b19">B</text></g>
+</g>
+<g transform="translate(440 0)"><g class="show2"><path d="M-165 0H-60m-9-7 9 7-9 7" fill="none" stroke="#a8b0bf" stroke-linejoin="round" stroke-linecap="round" stroke-width="4"/></g><rect x="-51" y="-51" width="102" height="102" rx="16.3" fill="none" stroke="#505460" stroke-width="2" stroke-dasharray="3 6"/>
+<g class="show2">
+<rect x="-51" y="-51" width="102" height="102" rx="16.3" fill="url(#node)" stroke="#838c9d" stroke-width="2"/>
+<text x="0" y="16.3" text-anchor="middle" font-size="48.4" fill="#f2f1ef">C</text></g>
+<g class="focus2">
+<rect x="-56" y="-56" width="112" height="112" rx="21.3" fill="none" stroke="#ff834d" stroke-opacity=".33" stroke-width="2"/>
+<rect x="-51" y="-51" width="102" height="102" rx="16.3" fill="url(#hot)"/>
+<text x="0" y="16.3" text-anchor="middle" font-size="48.4" fill="#211b19">C</text></g>
+</g>
+<g transform="translate(660 0)"><g class="show3"><path d="M-165 0H-60m-9-7 9 7-9 7" fill="none" stroke="#a8b0bf" stroke-linejoin="round" stroke-linecap="round" stroke-width="4"/></g><rect x="-51" y="-51" width="102" height="102" rx="16.3" fill="none" stroke="#505460" stroke-width="2" stroke-dasharray="3 6"/>
+<g class="show3">
+<rect x="-51" y="-51" width="102" height="102" rx="16.3" fill="url(#node)" stroke="#838c9d" stroke-width="2"/>
+<text x="0" y="16.3" text-anchor="middle" font-size="48.4" fill="#f2f1ef">D</text></g>
+<g class="focus3">
+<rect x="-56" y="-56" width="112" height="112" rx="21.3" fill="none" stroke="#ff834d" stroke-opacity=".33" stroke-width="2"/>
+<rect x="-51" y="-51" width="102" height="102" rx="16.3" fill="url(#hot)"/>
+<text x="0" y="16.3" text-anchor="middle" font-size="48.4" fill="#211b19">D</text></g>
+</g>
+</g></g>
+<rect x=".9" y=".9" width="1098.2" height="250.2" rx="16" fill="none" stroke="#ffffff" stroke-opacity=".16" stroke-width="1.8"/>
+</g>
+</svg>

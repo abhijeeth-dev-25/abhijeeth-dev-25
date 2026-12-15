@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+<title>MenuDot</title>
+<defs>
+  <linearGradient id="ink" x2=".8" y2="1">
+    <stop stop-color="#372725"/><stop offset="1" stop-color="#14161b"/>
+  </linearGradient>
+</defs>
+<rect x=".8" y=".8" width="46.4" height="46.4" rx="12" fill="url(#ink)" stroke="#9f694d" stroke-opacity=".68" stroke-width="1.6"/>
+<g stroke="#ff9561" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
+  <path d="M12 22v-7q0-3 3-3h7m5 0h6q3 0 3 3v7m0 5v6q0 3-3 3h-6m-5 0h-7q-3 0-3-3v-6"/><path d="M19 25v-5l5 5 5-5v8"/><circle cx="19" cy="29" r="1.6" fill="#ff9869" stroke="none"/>
+</g>
+</svg>

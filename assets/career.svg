@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+<title>CareerDot</title>
+<defs>
+  <linearGradient id="ink" x2=".8" y2="1">
+    <stop stop-color="#372725"/><stop offset="1" stop-color="#14161b"/>
+  </linearGradient>
+</defs>
+<rect x=".8" y=".8" width="46.4" height="46.4" rx="12" fill="url(#ink)" stroke="#9f694d" stroke-opacity=".68" stroke-width="1.6"/>
+<g stroke="#ff9561" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
+  <circle cx="24" cy="24" r="3.7" fill="#ff9561" stroke="none"/><ellipse rx="15" ry="7.3" cx="24" cy="24" transform="rotate(-39 24 24)"/><path d="M17.8 11.2A14 14 0 0 1 38 23M30.2 36.8A14 14 0 0 1 10 25" opacity=".86"/>
+</g>
+</svg>
